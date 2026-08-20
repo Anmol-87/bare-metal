@@ -49,7 +49,7 @@ function Architecture() {
           className="section-kicker"
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ onee: false }}
         >
           01 / SYSTEM ARCHITECTURE
         </motion.div>
@@ -57,7 +57,7 @@ function Architecture() {
         <motion.h2
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ onee: false }}
         >
           From bare metal
           <br />
@@ -67,7 +67,7 @@ function Architecture() {
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ onee: false }}
         >
           The PXE server acts as the first stage of the provisioning pipeline. A
           physical machine boots from the network, receives its configuration,
@@ -80,7 +80,7 @@ function Architecture() {
           className="flow-start"
           initial={{ opacity: 0, scale: 0.9 }}
           whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
+          viewport={{ onee: false }}
         >
           <span className="flow-index">00</span>
           <strong>BARE METAL</strong>
@@ -95,7 +95,7 @@ function Architecture() {
               className="stage-connector"
               initial={{ scaleY: 0 }}
               whileInView={{ scaleY: 1 }}
-              viewport={{ once: true }}
+              viewport={{ onee: false }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
             />
 
@@ -103,7 +103,7 @@ function Architecture() {
               className="stage-card"
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ onee: false }}
               transition={{
                 duration: 0.5,
                 delay: index * 0.1,
@@ -130,7 +130,7 @@ function Architecture() {
           className="flow-end"
           initial={{ opacity: 0, scale: 0.9 }}
           whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
+          viewport={{ onee: false }}
         >
           <span className="flow-index">07</span>
           <strong>LINUX SERVER</strong>
@@ -142,7 +142,7 @@ function Architecture() {
         className="architecture-result"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
+        viewport={{ onee: false }}
       >
         <div>
           <span className="result-label">POST-PROVISIONING</span>

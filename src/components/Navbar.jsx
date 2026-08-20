@@ -19,9 +19,10 @@ function Navbar() {
         <a href="#network">Network</a>
 
         <a href="#components">Components</a>
+        <a href="#milestones">Milestone</a>
       </div>
 
-      <a href="#project" className="nav-status">
+      <a href="#milestone" className="Milestones">
         <span />
         PBL-1
       </a>

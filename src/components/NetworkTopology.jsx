@@ -8,7 +8,7 @@ function NetworkTopology() {
           className="section-kicker"
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ onee: false }}
         >
           02 / LAB NETWORK
         </motion.div>
@@ -16,7 +16,7 @@ function NetworkTopology() {
         <motion.h2
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ onee: false }}
         >
           An isolated network
           <br />
@@ -26,7 +26,7 @@ function NetworkTopology() {
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ onee: false }}
         >
           PXE development should run inside a controlled lab network. The
           provisioning server provides DHCP and network-boot services to
@@ -38,7 +38,7 @@ function NetworkTopology() {
         className="network-diagram"
         initial={{ opacity: 0, scale: 0.96 }}
         whileInView={{ opacity: 1, scale: 1 }}
-        viewport={{ once: true }}
+        viewport={{ onee: false }}
         transition={{ duration: 0.7 }}
       >
         <div className="network-label top-label">
@@ -146,7 +146,7 @@ function NetworkTopology() {
         className="network-warning"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
+        viewport={{ onee: false }}
       >
         <div className="warning-icon">!</div>
 
