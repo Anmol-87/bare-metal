@@ -1969,10 +1969,6 @@
    IMPLEMENTATION MILESTONES
 ========================= */
 
-/* =========================
-   IMPLEMENTATION MILESTONES
-========================= */
-
 .milestones-section {
   width: min(1200px, calc(100% - 48px));
 
@@ -2006,9 +2002,7 @@
   line-height: 1.8;
 }
 
-/* =========================
-   TIMELINE
-========================= */
+/* Timeline */
 
 .milestone-timeline {
   position: relative;
@@ -2016,8 +2010,6 @@
   margin-top: 100px;
 
   padding-bottom: 40px;
-
-  overflow: visible;
 }
 
 .timeline-line {
@@ -2034,18 +2026,8 @@
       rgba(79, 220, 255, 0.5),
       rgba(79, 220, 255, 0.05));
 
-  box-shadow:
-    0 0 6px rgba(79, 220, 255, 0.25),
-    0 0 18px rgba(79, 220, 255, 0.08);
-
   transform: translateX(-50%);
-
-  z-index: 1;
 }
-
-/* =========================
-   MILESTONE
-========================= */
 
 .milestone {
   position: relative;
@@ -2055,8 +2037,6 @@
   width: 50%;
 
   margin-bottom: 35px;
-
-  z-index: 2;
 }
 
 .milestone-left {
@@ -2071,19 +2051,12 @@
   padding-left: 45px;
 }
 
-/* =========================
-   MILESTONE CARD
-========================= */
-
 .milestone-card {
-  position: relative;
-
   width: min(470px, 100%);
 
   padding: 24px;
 
   border: 1px solid rgba(255, 255, 255, 0.07);
-
   border-radius: 11px;
 
   background: rgba(12, 17, 22, 0.72);
@@ -2099,69 +2072,9 @@
   transform: translateY(-3px);
 }
 
-/* =========================
-   HORIZONTAL CONNECTION PIPE
-========================= */
-
-/* Left card → timeline */
-
-.milestone-left .milestone-card::after {
-  content: "";
-
-  position: absolute;
-
-  top: 50%;
-  right: -45px;
-
-  width: 45px;
-  height: 1px;
-
-  background: linear-gradient(to right,
-      rgba(79, 220, 255, 0.08),
-      rgba(79, 220, 255, 0.5));
-
-  box-shadow:
-    0 0 5px rgba(79, 220, 255, 0.25);
-
-  transform: translateY(-50%);
-
-  z-index: 1;
-}
-
-/* Right card → timeline */
-
-.milestone-right .milestone-card::before {
-  content: "";
-
-  position: absolute;
-
-  top: 50%;
-  left: -45px;
-
-  width: 45px;
-  height: 1px;
-
-  background: linear-gradient(to right,
-      rgba(79, 220, 255, 0.5),
-      rgba(79, 220, 255, 0.08));
-
-  box-shadow:
-    0 0 5px rgba(79, 220, 255, 0.25);
-
-  transform: translateY(-50%);
-
-  z-index: 1;
-}
-
-/* =========================
-   MILESTONE TOP
-========================= */
-
 .milestone-top {
   display: flex;
-
   justify-content: space-between;
-
   align-items: center;
 }
 
@@ -2169,7 +2082,6 @@
   color: #4fdcff;
 
   font-family: "DM Mono", monospace;
-
   font-size: 10px;
 }
 
@@ -2177,19 +2089,13 @@
   color: #596570;
 
   font-family: "DM Mono", monospace;
-
   font-size: 8px;
 }
-
-/* =========================
-   MILESTONE CONTENT
-========================= */
 
 .milestone-card h3 {
   margin-top: 18px;
 
   font-size: 19px;
-
   letter-spacing: -0.02em;
 }
 
@@ -2199,13 +2105,8 @@
   color: #6e7a85;
 
   font-size: 12px;
-
   line-height: 1.7;
 }
-
-/* =========================
-   COMMAND
-========================= */
 
 .milestone-command {
   margin-top: 18px;
@@ -2213,7 +2114,6 @@
   padding: 9px 11px;
 
   border: 1px solid rgba(255, 255, 255, 0.05);
-
   border-radius: 5px;
 
   background: rgba(0, 0, 0, 0.2);
@@ -2221,7 +2121,6 @@
   color: #697681;
 
   font-family: "DM Mono", monospace;
-
   font-size: 8px;
 }
 
@@ -2231,9 +2130,7 @@
   color: #43e69a;
 }
 
-/* =========================
-   TIMELINE NODES
-========================= */
+/* Timeline nodes */
 
 .milestone-node {
   position: absolute;
@@ -2244,14 +2141,11 @@
   height: 13px;
 
   border: 1px solid rgba(79, 220, 255, 0.6);
-
   border-radius: 50%;
 
   background: #0a0e12;
 
   transform: translateY(-50%);
-
-  z-index: 5;
 }
 
 .milestone-node span {
@@ -2267,104 +2161,20 @@
 
   background: #4fdcff;
 
-  box-shadow:
-    0 0 10px rgba(79, 220, 255, 0.8);
+  box-shadow: 0 0 10px rgba(79, 220, 255, 0.8);
 
   transform: translate(-50%, -50%);
 }
-
-/* Left node */
 
 .milestone-left .milestone-node {
   right: -6px;
 }
 
-/* Right node */
-
 .milestone-right .milestone-node {
   left: -6px;
 }
 
-/* =========================
-   NODE GLOW
-========================= */
-
-.milestone-node::after {
-  content: "";
-
-  position: absolute;
-
-  left: 50%;
-  top: 50%;
-
-  width: 24px;
-  height: 24px;
-
-  border-radius: 50%;
-
-  background: rgba(79, 220, 255, 0.06);
-
-  transform: translate(-50%, -50%);
-
-  animation: milestoneNodePulse 2.5s infinite ease-in-out;
-
-  z-index: -1;
-}
-
-@keyframes milestoneNodePulse {
-
-  0%,
-  100% {
-    opacity: 0.35;
-
-    transform: translate(-50%, -50%) scale(0.8);
-  }
-
-  50% {
-    opacity: 1;
-
-    transform: translate(-50%, -50%) scale(1.15);
-  }
-}
-
-/* =========================
-   PIPE GLOW
-========================= */
-
-.milestone-left .milestone-card::before,
-.milestone-right .milestone-card::after {
-  content: "";
-
-  position: absolute;
-
-  top: 50%;
-
-  width: 45px;
-  height: 5px;
-
-  background: linear-gradient(to right,
-      transparent,
-      rgba(79, 220, 255, 0.15),
-      transparent);
-
-  filter: blur(3px);
-
-  transform: translateY(-50%);
-
-  pointer-events: none;
-}
-
-.milestone-left .milestone-card::before {
-  right: -45px;
-}
-
-.milestone-right .milestone-card::after {
-  left: -45px;
-}
-
-/* =========================
-   FINAL GOAL
-========================= */
+/* Final goal */
 
 .final-goal {
   margin-top: 60px;
@@ -2372,7 +2182,6 @@
   padding: 30px;
 
   border: 1px solid rgba(79, 220, 255, 0.15);
-
   border-radius: 12px;
 
   background:
@@ -2385,25 +2194,19 @@
   color: #4fdcff;
 
   font-family: "DM Mono", monospace;
-
   font-size: 9px;
-
   letter-spacing: 0.08em;
 }
 
 .final-goal-flow {
   display: flex;
-
   align-items: center;
-
   justify-content: space-between;
-
   gap: 12px;
 
   margin-top: 22px;
 
   overflow-x: auto;
-
   padding-bottom: 4px;
 }
 
@@ -2413,7 +2216,6 @@
   color: #a2adb6;
 
   font-family: "DM Mono", monospace;
-
   font-size: 9px;
 }
 
@@ -2425,9 +2227,7 @@
   font-style: normal;
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
+/* Responsive */
 
 @media (max-width: 800px) {
   .milestones-section {
@@ -2456,7 +2256,6 @@
     justify-content: flex-start;
 
     padding-left: 25px;
-
     padding-right: 0;
   }
 
@@ -2464,7 +2263,6 @@
   .milestone-left .milestone-node,
   .milestone-right .milestone-node {
     left: -25px;
-
     right: auto;
   }
 
@@ -2472,19 +2270,75 @@
     width: 100%;
   }
 
-  /* Hide horizontal pipes on mobile */
-
-  .milestone-left .milestone-card::before,
-  .milestone-left .milestone-card::after,
-  .milestone-right .milestone-card::before,
-  .milestone-right .milestone-card::after {
-    display: none;
-  }
-
   .final-goal-flow {
     justify-content: flex-start;
   }
 }
+.network-connection::before,
+.branch-line::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(79, 220, 255, 0.3),
+      transparent);
+
+  opacity: 0.4;
+}
+.vertical-connection::before {
+  background: linear-gradient(to bottom,
+      transparent,
+      rgba(79, 220, 255, 0.3),
+      transparent);
+}
+/* =========================
+   PROVISIONING PIPELINE
+========================= */
+
+.pipeline-section {
+  width: min(1200px, calc(100% - 48px));
+
+  margin: 0 auto;
+
+  padding: 120px 0;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.pipeline-header {
+  max-width: 850px;
+}
+
+.pipeline-header h2 {
+  font-size: clamp(50px, 7vw, 92px);
+
+  line-height: 0.95;
+
+  letter-spacing: -0.06em;
+}
+
+.pipeline-header h2 span {
+  color: #697581;
+}
+
+.pipeline-header p {
+  max-width: 650px;
+
+  margin-top: 28px;
+
+  color: #7e8994;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
 /* =========================
    PIPELINE FLOW
 ========================= */
@@ -6350,9 +6204,11 @@
   border-radius: 14px;
 
   background:
-    radial-gradient(circle at 50% 25%,
+    radial-gradient(
+      circle at 50% 25%,
       rgba(255, 82, 82, 0.045),
-      transparent 40%),
+      transparent 40%
+    ),
     rgba(8, 12, 16, 0.88);
 }
 
@@ -6364,18 +6220,24 @@
   inset: 0;
 
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.022) 1px,
-      transparent 1px),
-    linear-gradient(90deg,
+    linear-gradient(
       rgba(255, 255, 255, 0.022) 1px,
-      transparent 1px);
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.022) 1px,
+      transparent 1px
+    );
 
   background-size: 35px 35px;
 
   mask-image:
-    radial-gradient(circle,
+    radial-gradient(
+      circle,
       black,
-      transparent 82%);
+      transparent 82%
+    );
 
   pointer-events: none;
 }
@@ -6402,7 +6264,7 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
-.incident-console-header>div:first-child {
+.incident-console-header > div:first-child {
   display: flex;
 
   flex-direction: column;
@@ -6460,7 +6322,6 @@
 }
 
 @keyframes incidentLivePulse {
-
   0%,
   100% {
     opacity: 0.4;
@@ -6495,9 +6356,11 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 
   background:
-    linear-gradient(90deg,
+    linear-gradient(
+      90deg,
       rgba(255, 82, 82, 0.035),
-      transparent 65%);
+      transparent 65%
+    );
 }
 
 .incident-status-icon {
@@ -6530,7 +6393,6 @@
 }
 
 @keyframes incidentAlertPulse {
-
   0%,
   100% {
     box-shadow:
@@ -6758,10 +6620,12 @@
   margin: 55px 4px 0;
 
   background:
-    linear-gradient(90deg,
+    linear-gradient(
+      90deg,
       rgba(255, 82, 82, 0.08),
       rgba(255, 82, 82, 0.3),
-      rgba(255, 82, 82, 0.08));
+      rgba(255, 82, 82, 0.08)
+    );
 }
 
 .incident-connector div {
@@ -6838,7 +6702,7 @@
   overflow: hidden;
 }
 
-.incident-log-body>div {
+.incident-log-body > div {
   display: grid;
 
   grid-template-columns: 75px 1fr 80px;
@@ -6857,11 +6721,11 @@
     background 0.25s ease;
 }
 
-.incident-log-body>div:last-child {
+.incident-log-body > div:last-child {
   border-bottom: none;
 }
 
-.incident-log-body>div:hover {
+.incident-log-body > div:hover {
   background: rgba(255, 255, 255, 0.025);
 }
 
@@ -6925,9 +6789,11 @@
   border-radius: 10px;
 
   background:
-    radial-gradient(circle at 20% 50%,
+    radial-gradient(
+      circle at 20% 50%,
       rgba(67, 230, 154, 0.035),
-      transparent 40%),
+      transparent 40%
+    ),
     rgba(67, 230, 154, 0.012);
 }
 
@@ -6950,7 +6816,6 @@
 }
 
 @keyframes recoveryRing {
-
   0%,
   100% {
     box-shadow:
@@ -7083,12 +6948,14 @@
   margin-bottom: 30px;
 
   background:
-    linear-gradient(to bottom,
+    linear-gradient(
+      to bottom,
       rgba(67, 230, 154, 0),
-      rgba(67, 230, 154, 0.5));
+      rgba(67, 230, 154, 0.5)
+    );
 }
 
-.pbl-complete>span {
+.pbl-complete > span {
   color: #4fdcff;
 
   font-family: "DM Mono", monospace;
@@ -7193,7 +7060,7 @@
     margin-top: -5px;
   }
 
-  .incident-log-body>div {
+  .incident-log-body > div {
     grid-template-columns: 65px 1fr;
 
     gap: 8px;
